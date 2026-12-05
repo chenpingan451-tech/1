@@ -8,9 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: TodoNoteApp
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -40,6 +38,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: TodoNote-Offline-APK
-          path: TodoNoteapp/app/build/outputs/apk/release/app-release.apk
+          path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 30
